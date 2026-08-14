@@ -31,7 +31,7 @@ buttonBerechnen = Button(master=tkFenster, bg='#FBD975', text='berechnen', comma
 buttonBerechnen.place(x=54, y=104, width=100, height=27)
 # Label mit Aufschrift BMI-Wert
 labelBMIWert = Label(master=tkFenster, bg='#D5E88F', text='BMI-Wert:')
-labelBMIWert.place(x=54, y=144, width=100, height=27)
+labelBMIWert.place(x=54, y=144, width=100, height=25)
 # Label für den BMI-Wert
 labelBMI = Label(master=tkFenster, bg='gray', text='')
 labelBMI.place(x=164, y=144, width=40, height=27)
